@@ -109,18 +109,18 @@ DHT11 센서는 보통 3핀이나 4핀 형태로 제공된다.
 
 ## DHT11 온습도 센서 제어
 
-회로연결
+### 1. 회로연결
 * VCC - 1번 핀
 * GND - 6번 핀
 * DATA - 7번 핀 (GPIO4)
 
-라즈베리파이 운영체제 업데이트 및 업그레이드
+### 2. 라즈베리파이 운영체제 업데이트 및 업그레이드
 ```bash
 sudo apt-get upgate
 sudo apt-get upgrade
 ```
 
-Python3, pip 설치
+### 3. Python3, pip 설치
 ```bash
 sudo apt-get install python3.8 python3-pip
 ```
@@ -129,7 +129,7 @@ sudo apt-get install python3.8 python3-pip
 ```bash
 sudo apt install build-essential python-dev python-openssl
 ```
-DHT11 실습 라이브러리 설치 및 파이썬 코드
+### 4. DHT11 실습 라이브러리 설치 및 파이썬 코드
 
 1. `git clone https://github.com/adafruit/Adafruit_Python_DHT.git`으로 라이브러리 설치
 2. 설치한 라이브러리 폴더로 이동 `sudo python setup.py install` 명령어를 실행한다
@@ -148,19 +148,19 @@ print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temper
 time.sleep(2.0)
 ```
 
-node.js 설치
+### 1. node.js 설치
 ```bash
 # Node.js 설치 스크립트 다운로드 및 실행
 curl -sL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt install -y nodejs
 ```
 
-node-red 설치
+### 2. node-red 설치
 ```bash
 sudo npm install -g --unsafe-perm node-red
 ```
 
-node-red 실행
+### 3. node-red 실행
 ```bash
 node-red-start
 ```
