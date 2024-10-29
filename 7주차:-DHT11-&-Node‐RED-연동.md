@@ -145,6 +145,7 @@ humidity = dhtDevice.humidity
 print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
 time.sleep(2.0)
 ```
+![image](https://github.com/user-attachments/assets/98d73b9b-f2f0-45bc-9d46-540f33cac079)
 
 ### 1. node.js 설치
 ```bash
