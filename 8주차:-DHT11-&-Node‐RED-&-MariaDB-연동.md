@@ -261,3 +261,5 @@ USE raspi_dht11;
 ```sql
 SELECT * FROM collect_data_red;
 ```
+
+![image](https://github.com/user-attachments/assets/0ffce416-41f3-4f0f-b5cf-f95141c3dd71)
