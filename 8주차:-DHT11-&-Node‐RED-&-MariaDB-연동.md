@@ -223,25 +223,25 @@ node-red-restart
 ```bash
 sudo mysql -u root -p
 ```
-DB생성
+### 5. DB생성
 ```sql
 CREATE DATABASE raspi_dht11
 character set utf8 collate utf8_general_ci;
 ```
-DB접속
+### 6. DB접속
 ```SQL
 USE raspi_dht11
 ```
-테이블 생성
+### 7. 테이블 생성
 ```sql
-create table collect_data(
+create table collect_data_red(
 sensor varchar(30) not null,
 collect_time datetime not null,
 temp_c float,
 temp_f float,
 humidity float);
 ```
-유저 생성
+### 8. 유저 생성
 ```sql
 create user 'id'@'%' identified by 'password';
 ```
