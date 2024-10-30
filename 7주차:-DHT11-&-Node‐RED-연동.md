@@ -158,8 +158,11 @@ sudo apt install -y nodejs
 ```bash
 sudo npm install -g --unsafe-perm node-red
 ```
-
-### 3. node-red 실행
+### 3. dht11 제어를 위한 패키지 다운
+```bash
+sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
+```
+### 4. node-red 실행
 ```bash
 node-red-start
 ```
