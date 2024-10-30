@@ -216,12 +216,12 @@ npm install node-red-node-mysql
 ```
 재시작해야 설치된 MariaDB 노드가 나타난다. 
 ```bash
-node-red-restart
+node-red-restart;
 ```
 
 ### 4. MariaDB 설정 및 데이터베이스 연결
 ```bash
-sudo mysql -u root -p
+sudo mysql -u root -p;
 ```
 ### 5. DB생성
 ```sql
@@ -230,7 +230,7 @@ character set utf8 collate utf8_general_ci;
 ```
 ### 6. DB접속
 ```SQL
-USE raspi_dht11
+USE raspi_dht11;
 ```
 ### 7. 테이블 생성
 ```sql
@@ -244,4 +244,20 @@ humidity float);
 ### 8. 유저 생성
 ```sql
 create user 'id'@'%' identified by 'password';
+```
+### 9. 권한부여
+```sql
+grant all privileges on raspi_dht11. * to 'id'@'$';
+```
+### 10. 생성한 유저로 로그인
+```dash
+sudo mysql -u id -p;
+```
+### 11. 사용할 데이터베이스 선택
+```sql
+USE raspi_dht11;
+```
+### 12. 사용할 테이블 선택 
+```sql
+SELECT * FROM collect_data_red;
 ```
