@@ -247,7 +247,7 @@ create user 'id'@'%' identified by 'password';
 ```
 ### 9. 권한부여
 ```sql
-grant all privileges on raspi_dht11. * to 'id'@'$';
+grant all privileges on raspi_dht11. * to 'id';
 ```
 ### 10. 생성한 유저로 로그인
 ```dash
