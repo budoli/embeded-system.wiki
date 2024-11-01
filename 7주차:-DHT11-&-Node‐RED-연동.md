@@ -166,4 +166,7 @@ sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
 ```bash
 node-red-start
 ```
-![스크린샷 2024-10-30 212121](https://github.com/user-attachments/assets/a8b3df99-2127-4f88-819a-11fe0d2ad8fc)
+
+![image](https://github.com/user-attachments/assets/7f285995-c66d-4046-a014-d74ac82f36de)
+
+![image](https://github.com/user-attachments/assets/f0f3674c-6446-42d9-837d-ae82ab6eb874)
