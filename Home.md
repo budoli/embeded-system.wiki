@@ -6,7 +6,7 @@ embeded-system class study
 [4주차](https://github.com/budoli/embeded-system/wiki/04%EC%A3%BC%EC%B0%A8) <br>
 [6주차](https://github.com/budoli/embeded-system/wiki/06%EC%A3%BC%EC%B0%A8) <br>
 [7주차](https://github.com/budoli/embeded-system/wiki/07%EC%A3%BC%EC%B0%A8:-DHT11-&-Node%E2%80%90RED-%EC%97%B0%EB%8F%99) <br>
-[8주차]() <br>
+[8주차](https://github.com/budoli/embeded-system/wiki/08%EC%A3%BC%EC%B0%A8:-DHT11-&-Node%E2%80%90RED-&-MariaDB-%EC%97%B0%EB%8F%99) <br>
 [9주차]() <br>
 [10주차]() <br>
 [11주차]() <br>
