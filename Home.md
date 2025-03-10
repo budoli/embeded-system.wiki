@@ -4,6 +4,5 @@ embeded-system class study
 [2주차](https://github.com/budoli/embeded-system/wiki/02%EC%A3%BC%EC%B0%A8) <br>
 [3주차](https://github.com/budoli/embeded-system/wiki/03%EC%A3%BC%EC%B0%A8:-raspberry-pi-%ED%99%98%EA%B2%BD%EB%A7%8C%EB%93%A4%EA%B8%B0) <br>
 [4주차](https://github.com/budoli/embeded-system/wiki/04%EC%A3%BC%EC%B0%A8) <br>
-[5주차]() <br>
-[6주차]() <br>
+[6주차](https://github.com/budoli/embeded-system/wiki/06%EC%A3%BC%EC%B0%A8) <br>
 [7주차]() <br>
